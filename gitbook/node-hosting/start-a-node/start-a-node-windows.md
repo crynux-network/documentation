@@ -22,15 +22,15 @@ Download the binary release version of the Crynux Node from the link below:
 
 For Robinhood users:
 
-{% embed url="https://drive.google.com/file/d/18yUfKfjh8Q2-Gtus9V_4hVaLAkXIfV0b/view?usp=drivesdk" %}
+{% embed url="https://drive.google.com/file/d/1O2m10-NIEoLf4pXU3BhnIzKzpFDHDMNd/view?usp=drivesdk" %}
 
 For Base users:
 
-{% embed url="https://drive.google.com/file/d/1msZ6OG_bTpk8gxdJBbz5HGfmzXssqM5k/view?usp=drivesdk" %}
+{% embed url="https://drive.google.com/file/d/1MRP3vRZrnv_bFDpG65WQmE5fFdrgGVxQ/view?usp=drivesdk" %}
 
 For Near users:
 
-{% embed url="https://drive.google.com/file/d/1Anzhrn0t8aF0sy7NOQGI2dbKhGuljzvV/view?usp=drivesdk" %}
+{% embed url="https://drive.google.com/file/d/1htg-mDvfy4oLcoCLPGBdFIOmdzHguQDE/view?usp=drivesdk" %}
 
 {% hint style="info" %}
 Starting a node on Windows using the binary release package, as described here, is still in **beta testing**. If you have trouble running the downloaded package, please use [the Docker version](start-a-node-docker.md) instead.
