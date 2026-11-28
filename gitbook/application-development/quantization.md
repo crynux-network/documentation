@@ -20,7 +20,7 @@ See [How to Run LLM using Crynux Network](how-to-run-llm-using-crynux-network/RE
 
 ### Raw Task API
 
-Put `quantization_config` (and optional `components` for image tasks) inside the `task_args` JSON string on `POST /inference_tasks`. See [Text-to-Text Task](execute-tasks/text-to-text-task.md) and [Text-to-Image Task](execute-tasks/text-to-image-task.md). The usual path is [Crynux AS](https://crynux-as.xyz); for self-hosted wallet and fee control, use [Crynux Bridge](crynux-bridge.md).
+Put `quantization_config` (and optional `components` for Image or Video tasks) inside the `task_args` JSON string on `POST /inference_tasks`. See [Execute Tasks](execute-tasks/README.md). The usual path is [Crynux AS](https://crynux-as.xyz); for self-hosted wallet and fee control, use [Crynux Bridge](crynux-bridge.md).
 
 ## LLM Quantization
 
@@ -73,7 +73,7 @@ print(res.choices[0].message.content)
 {% tab title="Raw Task `task_args`" %}
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "model": "Qwen/Qwen3.8-27B",
   "messages": [{"role": "user", "content": "Say hello in one sentence."}],
   "dtype": "bfloat16",
@@ -99,7 +99,7 @@ Supported `quant_kwargs` include `load_in_8bit`, `llm_int8_threshold` (for examp
 
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "model": "Qwen/Qwen3.8-27B",
   "messages": [{"role": "user", "content": "Say hello in one sentence."}],
   "dtype": "bfloat16",
@@ -121,7 +121,7 @@ Requires a GPU with compute capability 8.9 or higher.
 
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "model": "Qwen/Qwen3.8-27B",
   "messages": [{"role": "user", "content": "Say hello in one sentence."}],
   "dtype": "bfloat16",
@@ -215,7 +215,7 @@ result = client.images.generate(
 {% tab title="Raw Task `task_args`" %}
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "base_model": {"name": "black-forest-labs/FLUX.2-klein-4B", "revision": null},
   "dtype": "bfloat16",
   "prompt": "A product photo of a white ceramic cup on a wooden table",
@@ -261,7 +261,7 @@ Keep `base_model` as the full Diffusers pipeline. Replace `transformer` with a c
 
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "base_model": {"name": "Tongyi-MAI/Z-Image-Turbo", "revision": null},
   "dtype": "bfloat16",
   "prompt": "A product photo of a white ceramic cup on a wooden table",
@@ -296,7 +296,7 @@ Use a complete Nunchaku Lite Diffusers pipeline as `base_model`. Do not set `com
 
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "base_model": {
     "name": "lite-infer/z-image-turbo-nunchaku-lite-int4_r32-bnb4-text-encoder",
     "revision": null

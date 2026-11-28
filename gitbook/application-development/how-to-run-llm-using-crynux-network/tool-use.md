@@ -283,7 +283,7 @@ Responses uses a flat function tool shape and returns `function_call` output ite
 
 ## Raw Task API
 
-Raw Task `GPTTaskArgs` accepts the same `tools` and `tool_choice` fields. The download result keeps tool-call syntax in `choices[].message.content` and does not populate OpenAI `message.tool_calls`. Prefer `/chat/completions` or `/responses` when you need the parsed OpenAI tool-call objects. See [Text-to-Text Task](../execute-tasks/text-to-text-task.md).
+Raw Task `GPTTaskArgs` accepts the same `tools` and `tool_choice` fields. The download result keeps tool-call syntax in `choices[].message.content` and does not populate OpenAI `message.tool_calls`. Prefer `/chat/completions` or `/responses` when you need the parsed OpenAI tool-call objects. See [LLM Task](../execute-tasks/llm-task.md).
 
 ## Parameter Details
 

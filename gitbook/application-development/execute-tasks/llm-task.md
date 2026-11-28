@@ -1,8 +1,8 @@
 ---
-description: How to define and submit a text-to-text Raw Task
+description: How to define and submit an LLM Raw Task
 ---
 
-# Text-to-Text Task
+# LLM Task
 
 A GPT Task is a JSON document (`GPTTaskArgs`) that describes one LLM generation job. Crynux nodes load the Hugging Face model, apply the chat template, run generation, and return a structured JSON result.
 
@@ -10,21 +10,21 @@ If you only need standard chat, tool calling, structured output, or the Response
 
 For most applications, submit Raw Tasks through [Crynux AS](https://crynux-as.xyz) as shown below. If you need more complex control—such as managing your own wallet and Relay `task_fee`, Bridge-side repeat tasks, or operating without Crynux AS—deploy your own [Crynux Bridge](../crynux-bridge.md) and call its Raw Task and Batch Task APIs.
 
-## Sending Text-to-Text Tasks via Crynux AS (Raw Task API)
+## Sending LLM Tasks via Crynux AS (Raw Task API)
 
 {% hint style="info" %}
-Replace `<endpoint_token>` and `your-api-key` with your project endpoint token and API key from the [Crynux AS](https://crynux-as.xyz) dashboard.
+Replace `<base_url>` and `your-api-key` with your project Base URL and API key from the [Crynux AS](https://crynux-as.xyz) dashboard.
 {% endhint %}
 
 | Operation | Method and path |
 | --- | --- |
-| Create one task | `POST /api/<endpoint_token>/v1/inference_tasks` |
-| Create up to 100 tasks | `POST /api/<endpoint_token>/v1/inference_tasks/batch` |
-| Get status | `GET /api/<endpoint_token>/v1/inference_tasks/<client_task_id>` |
-| Batch status | `POST /api/<endpoint_token>/v1/inference_tasks/batch/status` |
-| Download LLM JSON | `GET /api/<endpoint_token>/v1/inference_tasks/<client_task_id>/llm` |
+| Create one task | `POST /inference_tasks` |
+| Create up to 100 tasks | `POST /inference_tasks/batch` |
+| Get status | `GET /inference_tasks/<client_task_id>` |
+| Batch status | `POST /inference_tasks/batch/status` |
+| Download LLM JSON | `GET /inference_tasks/<client_task_id>/llm` |
 
-Authenticate with `Authorization: Bearer <api-key-or-owner-jwt>`.
+Authenticate with `Authorization: Bearer <api-key>`.
 
 ### Top-level request fields (outside `task_args`)
 
@@ -33,7 +33,7 @@ Authenticate with `Authorization: Bearer <api-key-or-owner-jwt>`.
 | `task_type` | Yes | Must be `1` for LLM tasks |
 | `task_args` | Yes | JSON **string** of `GPTTaskArgs` |
 | `min_vram` | No | Minimum GPU VRAM in GB. When omitted, [Crynux AS](https://crynux-as.xyz) matches the loaded-models cache using model id plus `quantization_config` / `dtype` when present; otherwise it selects the row with the greatest `min_vram` for that model |
-| `task_version` | No | Task version string, for example `"3.7.1"` |
+| `task_version` | No | Task version string, for example `"3.8.0"` |
 | `queue_timeout` | No | Queue wait budget in seconds (Flexible Pricing). Positive integer. Not part of `task_args` |
 
 Do not send `task_fee`. [Crynux AS](https://crynux-as.xyz) owns pricing from the project Cost Level.
@@ -65,14 +65,14 @@ import json
 import time
 import requests
 
-BASE = "https://api.crynux-as.xyz/api/<endpoint_token>/v1"
+BASE = "<base_url>"
 HEADERS = {
     "Authorization": "Bearer your-api-key",
     "Content-Type": "application/json",
 }
 
 task_args = {
-    "version": "3.7.1",
+    "version": "3.8.0",
     "model": "Qwen/Qwen3.5-9B",
     "messages": [
         {"role": "user", "content": "What is the capital of France?"}
@@ -92,7 +92,7 @@ create = requests.post(
         "task_type": 1,
         "task_args": json.dumps(task_args),
         "min_vram": 24,
-        "task_version": "3.7.1",
+        "task_version": "3.8.0",
         "queue_timeout": 3600,
     },
     timeout=60,
@@ -129,14 +129,14 @@ print(result.json())
 
 {% tab title="JavaScript" %}
 ```javascript
-const BASE = "https://api.crynux-as.xyz/api/<endpoint_token>/v1";
+const BASE = "<base_url>";
 const HEADERS = {
   Authorization: "Bearer your-api-key",
   "Content-Type": "application/json",
 };
 
 const taskArgs = {
-  version: "3.7.1",
+  version: "3.8.0",
   model: "Qwen/Qwen3.5-9B",
   messages: [{ role: "user", content: "What is the capital of France?" }],
   generation_config: {
@@ -158,7 +158,7 @@ const createRes = await fetch(`${BASE}/inference_tasks`, {
     task_type: 1,
     task_args: JSON.stringify(taskArgs),
     min_vram: 24,
-    task_version: "3.7.1",
+    task_version: "3.8.0",
     queue_timeout: 3600,
   }),
 });
@@ -207,7 +207,7 @@ console.log(await resultRes.json());
 import json
 import requests
 
-BASE = "https://api.crynux-as.xyz/api/<endpoint_token>/v1"
+BASE = "<base_url>"
 HEADERS = {
     "Authorization": "Bearer your-api-key",
     "Content-Type": "application/json",
@@ -215,7 +215,7 @@ HEADERS = {
 
 def make_task(prompt: str) -> dict:
     task_args = {
-        "version": "3.7.1",
+        "version": "3.8.0",
         "model": "Qwen/Qwen3.5-9B",
         "messages": [{"role": "user", "content": prompt}],
         "generation_config": {"max_new_tokens": 64},
@@ -260,7 +260,7 @@ print(status.json())
 
 {% tab title="JavaScript" %}
 ```javascript
-const BASE = "https://api.crynux-as.xyz/api/<endpoint_token>/v1";
+const BASE = "<base_url>";
 const HEADERS = {
   Authorization: "Bearer your-api-key",
   "Content-Type": "application/json",
@@ -268,7 +268,7 @@ const HEADERS = {
 
 function makeTask(prompt) {
   const taskArgs = {
-    version: "3.7.1",
+    version: "3.8.0",
     model: "Qwen/Qwen3.5-9B",
     messages: [{ role: "user", content: prompt }],
     generation_config: { max_new_tokens: 64 },
@@ -317,7 +317,7 @@ console.log(await statusRes.json());
 
 ```json
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "model": "Qwen/Qwen3.5-9B",
   "revision": null,
   "messages": [
@@ -355,7 +355,7 @@ More runnable samples are available in the [gpt-task GitHub repository](https://
 
 ### `version`
 
-Schema version string, for example `"3.7.1"`.
+Schema version string, for example `"3.8.0"`.
 
 ### `model` and `revision`
 

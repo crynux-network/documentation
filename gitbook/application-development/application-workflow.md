@@ -134,16 +134,10 @@ The task parameters are organized as a JSON string. An example of the parameters
 }
 ```
 
-The task definition above follows the schema given in the [Stable Diffusion Task Framework](https://github.com/crynux-network/stable-diffusion-task). A wide range of common configurations are supported. The framework also provides a JSON schema to validate task parameters. More information about the framework can be found in the document below:&#x20;
+The task definition above follows the schema given in the [Stable Diffusion Task Framework](https://github.com/crynux-network/stable-diffusion-task). A wide range of common configurations are supported. The framework also provides a JSON schema to validate task parameters. Task argument schemas for Image, LLM, Video, and other task types are documented in:
 
-{% content-ref url="execute-tasks/text-to-image-task.md" %}
-[text-to-image-task.md](execute-tasks/text-to-image-task.md)
-{% endcontent-ref %}
-
-A similar framework for the GPT text generation task is also provided in the following document:
-
-{% content-ref url="execute-tasks/text-to-text-task.md" %}
-[text-to-text-task.md](execute-tasks/text-to-text-task.md)
+{% content-ref url="execute-tasks/README.md" %}
+[Execute Tasks](execute-tasks/README.md)
 {% endcontent-ref %}
 
 {% hint style="info" %}

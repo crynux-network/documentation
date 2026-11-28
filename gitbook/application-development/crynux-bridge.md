@@ -68,12 +68,8 @@ Create returns immediately with a client task `id` and `phase` `queued`. Poll un
 
 Task argument schemas are documented in:
 
-{% content-ref url="execute-tasks/text-to-image-task.md" %}
-[Text-to-Image Task](execute-tasks/text-to-image-task.md)
-{% endcontent-ref %}
-
-{% content-ref url="execute-tasks/text-to-text-task.md" %}
-[Text-to-Text Task](execute-tasks/text-to-text-task.md)
+{% content-ref url="execute-tasks/README.md" %}
+[Execute Tasks](execute-tasks/README.md)
 {% endcontent-ref %}
 
 ### Create, poll, and download
@@ -92,7 +88,7 @@ HEADERS = {
 }
 
 task_args = {
-    "version": "3.7.1",
+    "version": "3.8.0",
     "model": "Qwen/Qwen3.5-9B",
     "messages": [
         {"role": "user", "content": "What is the capital of France?"}
@@ -156,7 +152,7 @@ const HEADERS = {
 };
 
 const taskArgs = {
-  version: "3.7.1",
+  version: "3.8.0",
   model: "Qwen/Qwen3.5-9B",
   messages: [{ role: "user", content: "What is the capital of France?" }],
   generation_config: {
@@ -235,7 +231,7 @@ HEADERS = {
 
 def make_task(prompt: str) -> dict:
     task_args = {
-        "version": "3.7.1",
+        "version": "3.8.0",
         "model": "Qwen/Qwen3.5-9B",
         "messages": [{"role": "user", "content": prompt}],
         "generation_config": {"max_new_tokens": 64},
@@ -289,7 +285,7 @@ const HEADERS = {
 
 function makeTask(prompt) {
   const taskArgs = {
-    version: "3.7.1",
+    version: "3.8.0",
     model: "Qwen/Qwen3.5-9B",
     messages: [{ role: "user", content: prompt }],
     generation_config: { max_new_tokens: 64 },
