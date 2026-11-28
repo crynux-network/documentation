@@ -210,4 +210,4 @@ print(result)
 
 ## Raw Task API
 
-The Raw Task API also accepts `response_format` inside `GPTTaskArgs`. Download results remain the gpt-task raw response: the JSON is still a string in `choices[].message.content`, and Crynux AS does not parse it into an object. Prefer the OpenAI-compatible APIs above unless you need Raw Task lifecycle control. See [Text-to-Text Task](../execute-tasks/text-to-text-task.md).
+The Raw Task API also accepts `response_format` inside `GPTTaskArgs`. Download results remain the gpt-task raw response: the JSON is still a string in `choices[].message.content`, and Crynux AS does not parse it into an object. Prefer the OpenAI-compatible APIs above unless you need Raw Task lifecycle control. See [LLM Task](../execute-tasks/llm-task.md).

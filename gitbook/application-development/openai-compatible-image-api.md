@@ -220,7 +220,7 @@ Crynux extends the OpenAI Images APIs with the fields below. In the Python OpenA
 | `vram_limit` | Minimum GPU VRAM in GB. You can also set it in the URL path as `/v1/<vram_limit>/images/generations` or `/v1/<vram_limit>/images/edits`. The path value overrides the body value. When omitted, Crynux uses the matched loaded-model `min_vram` |
 | `queue_timeout` | Queue wait budget in seconds. See Flexible Pricing below |
 | `quantization_config` | Optional object or `null` for task-time quantization. See [Model Quantization](quantization.md). For multipart `/images/edits`, send either one JSON form field or OpenAI SDK bracket fields such as `quantization_config[quant_kwargs][load_in_4bit]` |
-| `components` | Optional object or `null` that replaces pipeline components, for example a GGUF `transformer` or a standalone `vae`. See [Model Quantization](quantization.md) and [Text-to-Image Task](execute-tasks/text-to-image-task.md) |
+| `components` | Optional object or `null` that replaces pipeline components, for example a GGUF `transformer` or a standalone `vae`. See [Model Quantization](quantization.md) and [Image Generation and Image Edit](execute-tasks/image-generation-and-edit.md) |
 
 ### Flexible Pricing with `queue_timeout`
 
@@ -228,7 +228,7 @@ Crynux schedules queued tasks by task fee. That is Flexible Pricing: a higher Co
 
 You can combine a low project Cost Level with a long `queue_timeout` (for example several hours). The task stays in the queue longer and can run when the network is quieter, which is cheaper for large batches that do not need an immediate result.
 
-Synchronous Image APIs (`/v1/images/generations` and `/v1/images/edits`) hold one HTTP request until the job finishes. That hold is limited (about 10 minutes by default) and is not suitable for long queue waits. For low Cost Level + long `queue_timeout`, do not use the synchronous Images APIs. Use the asynchronous Raw Task API instead: create the task with `POST /inference_tasks` or `POST /inference_tasks/batch`, poll status, then download the PNG when the task succeeds. See [Text-to-Image Task](execute-tasks/text-to-image-task.md).
+Synchronous Image APIs (`/v1/images/generations` and `/v1/images/edits`) hold one HTTP request until the job finishes. That hold is limited (about 10 minutes by default) and is not suitable for long queue waits. For low Cost Level + long `queue_timeout`, do not use the synchronous Images APIs. Use the asynchronous Raw Task API instead: create the task with `POST /inference_tasks` or `POST /inference_tasks/batch`, poll status, then download the PNG when the task succeeds. See [Image Generation and Image Edit](execute-tasks/image-generation-and-edit.md).
 
 ### Example with extended parameters
 
@@ -336,8 +336,8 @@ Use the OpenAI-compatible Images APIs when you want a simple generation or edit 
 * explicit `dtype`
 * asynchronous create-and-poll, batch create (`POST /inference_tasks/batch`), or long `queue_timeout` Flexible Pricing jobs
 
-{% content-ref url="execute-tasks/text-to-image-task.md" %}
-[Text-to-Image Task](execute-tasks/text-to-image-task.md)
+{% content-ref url="execute-tasks/image-generation-and-edit.md" %}
+[Image Generation and Image Edit](execute-tasks/image-generation-and-edit.md)
 {% endcontent-ref %}
 
 If you need still more direct control over the wallet, Relay `task_fee`, Bridge-side repeat tasks, or the task lifecycle without Crynux AS, deploy your own [Crynux Bridge](crynux-bridge.md).

@@ -36,8 +36,8 @@ A general framework to define and execute the Stable Diffusion tasks is develope
 
 The following document gives more information on how to write a Stable Diffusion task:
 
-{% content-ref url="../application-development/execute-tasks/text-to-image-task.md" %}
-[text-to-image-task.md](../application-development/execute-tasks/text-to-image-task.md)
+{% content-ref url="../application-development/execute-tasks/image-generation-and-edit.md" %}
+[image-generation-and-edit.md](../application-development/execute-tasks/image-generation-and-edit.md)
 {% endcontent-ref %}
 
 And more examples can be found in the GitHub repository:

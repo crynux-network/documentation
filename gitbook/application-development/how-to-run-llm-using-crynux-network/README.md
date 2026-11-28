@@ -111,7 +111,7 @@ You can combine a low project Cost Level with a long `queue_timeout` (for exampl
 Synchronous LLM APIs (`/v1/chat/completions`, `/v1/completions`, and `/v1/responses` with `background=false`) hold one HTTP request until the job finishes. That hold is limited (about 10 minutes by default) and is not suitable for long queue waits. For low Cost Level + long `queue_timeout`, do not use those synchronous APIs. Use asynchronous APIs instead:
 
 * [Responses API](responses-api.md) with `background=true`, or
-* [Raw Task API](../execute-tasks/text-to-text-task.md) create-and-poll
+* [Raw Task API](../execute-tasks/llm-task.md) create-and-poll
 
 ### Example with extended parameters
 
@@ -216,8 +216,8 @@ Use the OpenAI-compatible LLM APIs when you want chat completions, tool calling,
 * a specific Hugging Face `revision`
 * full control over `GPTTaskArgs`, including `template_args` and task-level create-and-poll flow
 
-{% content-ref url="../execute-tasks/text-to-text-task.md" %}
-[Text-to-Text Task](../execute-tasks/text-to-text-task.md)
+{% content-ref url="../execute-tasks/llm-task.md" %}
+[LLM Task](../execute-tasks/llm-task.md)
 {% endcontent-ref %}
 
 If you need still more direct control over the wallet, Relay `task_fee`, Bridge-side repeat tasks, or the task lifecycle without Crynux AS, deploy your own [Crynux Bridge](../crynux-bridge.md).
