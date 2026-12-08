@@ -104,37 +104,37 @@ Download the package according to your platform, and follow the tutorials below:
             <td>Robinhood</td>
             <td>Windows</td>
             <td>Nvidia GPU with 8GB VRAM</td>
-            <td><a href="https://drive.google.com/uc?id=1O2m10-NIEoLf4pXU3BhnIzKzpFDHDMNd&export=download">crynux-node-lithium-v3.8.0-rh-windows-x64.zip</a></td>
+            <td><a href="https://drive.google.com/uc?id=1BaYKjq8EUsfmrzqrNevza__XLuwqiNjD&export=download">crynux-node-lithium-v3.8.1-rh-windows-x64.zip</a></td>
         </tr>
         <tr>
             <td>Robinhood</td>
             <td>Mac</td>
             <td>M1/M2/M3 and later</td>
-            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.0/crynux-node-lithium-v3.8.0-rh-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.0-rh-mac-arm64-signed.dmg</a></td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-rh-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.1-rh-mac-arm64-signed.dmg</a></td>
         </tr>
         <tr>
             <td>Base</td>
             <td>Windows</td>
             <td>Nvidia GPU with 8GB VRAM</td>
-            <td><a href="https://drive.google.com/uc?id=1MRP3vRZrnv_bFDpG65WQmE5fFdrgGVxQ&export=download">crynux-node-lithium-v3.8.0-base-windows-x64.zip</a></td>
+            <td><a href="https://drive.google.com/uc?id=1b7ClmK7Sq3o9ZfdzbW6-mC6akRHzS5rx&export=download">crynux-node-lithium-v3.8.1-base-windows-x64.zip</a></td>
         </tr>
         <tr>
             <td>Base</td>
             <td>Mac</td>
             <td>M1/M2/M3 and later</td>
-            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.0/crynux-node-lithium-v3.8.0-base-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.0-base-mac-arm64-signed.dmg</a></td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-base-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.1-base-mac-arm64-signed.dmg</a></td>
         </tr>
         <tr>
             <td>Near</td>
             <td>Windows</td>
             <td>Nvidia GPU with 8GB VRAM</td>
-            <td><a href="https://drive.google.com/uc?id=1htg-mDvfy4oLcoCLPGBdFIOmdzHguQDE&export=download">crynux-node-lithium-v3.8.0-near-windows-x64.zip</a></td>
+            <td><a href="https://drive.google.com/uc?id=1-72R4NfAww0pqkQm0uKjw-JtvqlQsvYj&export=download">crynux-node-lithium-v3.8.1-near-windows-x64.zip</a></td>
         </tr>
         <tr>
             <td>Near</td>
             <td>Mac</td>
             <td>M1/M2/M3 and later</td>
-            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.0/crynux-node-lithium-v3.8.0-near-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.0-near-mac-arm64-signed.dmg</a></td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-near-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.1-near-mac-arm64-signed.dmg</a></td>
         </tr>
     </tbody>
 </table>
