@@ -32,10 +32,6 @@ For Base users:
 
 {% embed url="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-base-mac-arm64-unsigned.dmg" %}
 
-For Near users:
-
-{% embed url="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-near-mac-arm64-unsigned.dmg" %}
-
 ## 3. Start the node
 
 Double-click on the icon of the newly installed app to start the node:
