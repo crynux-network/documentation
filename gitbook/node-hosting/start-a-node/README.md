@@ -4,7 +4,54 @@
 2. ~~Join waitlist and wait for the email from us~~ \[<mark style="color:blue;">**No waitlist, just install the Crynux Node app, you can start earning CNX tokens right away**</mark>]
 3. Just download the package according to your platform, and follow the tutorials below:
 
-<table><thead><tr><th width="131">Blockchain</th><th width="131">Platform</th><th width="261">Requirements</th><th data-type="content-ref">Download Link</th></tr></thead><tbody><tr><td>Robinhood</td><td>Windows</td><td>Nvidia GPU with 8GB VRAM</td><td><a href="https://drive.google.com/uc?id=1BaYKjq8EUsfmrzqrNevza__XLuwqiNjD&#x26;export=download">https://drive.google.com/uc?id=1BaYKjq8EUsfmrzqrNevza__XLuwqiNjD&#x26;export=download</a></td></tr><tr><td>Robinhood</td><td>Mac</td><td>M1/M2/M3 and later</td><td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-rh-mac-arm64-unsigned.dmg">https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-rh-mac-arm64-unsigned.dmg</a></td></tr><tr><td>Base</td><td>Windows</td><td>Nvidia GPU with 8GB VRAM</td><td><a href="https://drive.google.com/uc?id=1b7ClmK7Sq3o9ZfdzbW6-mC6akRHzS5rx&#x26;export=download">https://drive.google.com/uc?id=1b7ClmK7Sq3o9ZfdzbW6-mC6akRHzS5rx&#x26;export=download</a></td></tr><tr><td>Base</td><td>Mac</td><td>M1/M2/M3 and later</td><td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-base-mac-arm64-unsigned.dmg">https://github.com/crynux-network/crynux-node/releases/download/v3.8.1/crynux-node-lithium-v3.8.1-base-mac-arm64-unsigned.dmg</a></td></tr></tbody></table>
+<table>
+    <thead>
+        <tr>
+            <th width="131">Blockchain</th>
+            <th width="131">Platform</th>
+            <th width="261">Requirements</th>
+            <th data-type="content-ref">Download Link</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Robinhood</td>
+            <td>Windows</td>
+            <td>Nvidia GPU with 8GB VRAM</td>
+            <td><a href="https://drive.google.com/uc?id=1SvaEblEU9w8ilr6m4ZNVJH8vZvgVLC2Y&export=download">crynux-node-lithium-v3.8.2-rh-windows-x64.zip</a></td>
+        </tr>
+        <tr>
+            <td>Robinhood</td>
+            <td>Mac</td>
+            <td>M1/M2/M3 and later</td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.2/crynux-node-lithium-v3.8.2-rh-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.2-rh-mac-arm64-signed.dmg</a></td>
+        </tr>
+        <tr>
+            <td>Base</td>
+            <td>Windows</td>
+            <td>Nvidia GPU with 8GB VRAM</td>
+            <td><a href="https://drive.google.com/uc?id=1E3XWxfSHdcYAN4b3ACGkltfDcjsxF7QX&export=download">crynux-node-lithium-v3.8.2-base-windows-x64.zip</a></td>
+        </tr>
+        <tr>
+            <td>Base</td>
+            <td>Mac</td>
+            <td>M1/M2/M3 and later</td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.2/crynux-node-lithium-v3.8.2-base-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.2-base-mac-arm64-signed.dmg</a></td>
+        </tr>
+        <tr>
+            <td>Near</td>
+            <td>Windows</td>
+            <td>Nvidia GPU with 8GB VRAM</td>
+            <td><a href="https://drive.google.com/uc?id=19Q5gzO-7fwD_8MZrGoQQXTR5wNxG0BXJ&export=download">crynux-node-lithium-v3.8.2-near-windows-x64.zip</a></td>
+        </tr>
+        <tr>
+            <td>Near</td>
+            <td>Mac</td>
+            <td>M1/M2/M3 and later</td>
+            <td><a href="https://github.com/crynux-network/crynux-node/releases/download/v3.8.2/crynux-node-lithium-v3.8.2-near-mac-arm64-unsigned.dmg">crynux-node-lithium-v3.8.2-near-mac-arm64-signed.dmg</a></td>
+        </tr>
+    </tbody>
+</table>
 
 ## Tutorials
 
@@ -22,13 +69,13 @@
 
 ### Cloud services based on Docker
 
-_Vast.ai_
+*Vast.ai*
 
 {% content-ref url="start-a-node-vast.md" %}
 [start-a-node-vast.md](start-a-node-vast.md)
 {% endcontent-ref %}
 
-_Octa.space_
+*Octa.space*
 
 {% content-ref url="start-a-node-octa.md" %}
 [start-a-node-octa.md](start-a-node-octa.md)
