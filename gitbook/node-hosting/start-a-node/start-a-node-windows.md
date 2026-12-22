@@ -28,10 +28,6 @@ For Base users:
 
 {% embed url="https://drive.google.com/file/d/1E3XWxfSHdcYAN4b3ACGkltfDcjsxF7QX/view?usp=drivesdk" %}
 
-For Near users:
-
-{% embed url="https://drive.google.com/file/d/19Q5gzO-7fwD_8MZrGoQQXTR5wNxG0BXJ/view?usp=drivesdk" %}
-
 {% hint style="info" %}
 Starting a node on Windows using the binary release package, as described here, is still in **beta testing**. If you have trouble running the downloaded package, please use [the Docker version](start-a-node-docker.md) instead.
 {% endhint %}
