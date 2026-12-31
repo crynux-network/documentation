@@ -54,8 +54,8 @@ Only the row matching the current state applies. A state transition invalidates 
 
 | Current state | Deadline | Transition | Fee handling | Node handling |
 | --- | --- | --- | --- | --- |
-| `Queued` | Ordinary GPT and Stable Diffusion: `CreateTime + queue_timeout_seconds`. Stable Diffusion fine-tuning: `CreateTime + 3 minutes + Timeout`. | `Queued → EndAborted`, reason `TaskAbortTimeout` | Full refund | No selected node and no penalty |
-| `Started` or `ParametersUploaded` | `StartTime + Timeout` | Current state `→ EndAborted`, reason `TaskAbortTimeout` | Full refund | Execution-timeout health penalty, then release |
+| `Queued` | Ordinary GPT, Stable Diffusion and video: `CreateTime + queue_timeout_seconds`. Stable Diffusion fine-tuning: `CreateTime + 3 minutes + Timeout`. | `Queued → EndAborted`, reason `TaskAbortQueueTimeout` for ordinary tasks or `TaskAbortTimeout` for fine-tuning | Full refund | No selected node and no penalty |
+| `Started` or `ParametersUploaded` | `StartTime + Timeout` | Current state `→ EndAborted`, reason `TaskAbortExecutionTimeout` for ordinary tasks or `TaskAbortTimeout` for fine-tuning | Full refund | Execution-timeout health penalty, then release |
 | `ScoreReady` or `ErrorReported` | `ScoreReadyTime + app_validation_timeout_seconds` | Current state `→ EndAborted`, reason `TaskAbortCreatorValidationTimeout` | No refund; distribute this task's fee using the successful-task fee split | No penalty, then release |
 | `Validated` or `GroupValidated` | `ValidatedTime + result_upload_timeout_seconds` | Current state `→ EndAborted`, reason `TaskAbortResultUploadTimeout` | Full refund | Result-upload-timeout health penalty, then release |
 
